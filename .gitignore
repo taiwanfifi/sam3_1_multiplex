@@ -1,0 +1,16 @@
+# Large model files (download separately)
+checkpoints/
+
+# Benchmark artifacts (regenerable)
+benchmark_output/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.ipynb_checkpoints/
+
+# Outputs
+*.log
+output/
